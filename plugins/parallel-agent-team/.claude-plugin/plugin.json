@@ -1,0 +1,6 @@
+{
+  "name": "parallel-agent-team",
+  "description": "Scaffold a multi-agent Claude Code org: beads task board with DAG dependencies and human checkpoints, one git worktree per agent, role files, and a tmux launcher",
+  "version": "1.0.0",
+  "author": { "name": "Rhea Rao", "email": "imrhearao@gmail.com" }
+}

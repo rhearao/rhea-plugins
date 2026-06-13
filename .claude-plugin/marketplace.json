@@ -1,0 +1,13 @@
+{
+  "name": "rhea-plugins",
+  "owner": { "name": "Rhea Rao", "email": "imrhearao@gmail.com" },
+  "description": "Rhea's Claude Code plugins",
+  "plugins": [
+    {
+      "name": "parallel-agent-team",
+      "source": "./plugins/parallel-agent-team",
+      "description": "Multi-agent Claude Code org scaffolding (beads + worktrees + tmux)",
+      "keywords": ["multi-agent", "beads", "worktrees", "tmux", "orchestration"]
+    }
+  ]
+}
